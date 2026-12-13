@@ -3786,6 +3786,15 @@
     "typeOverrides": {}
   },
   {
+    "name": "T.Scott '26",
+    "team": "LAD",
+    "positions": ["CP"],
+    "basicStats": [74, 72, 50, 71, 74],
+    "gradeIncrease": [19, 17, 5, 16, 18],
+    "types": ["signature", "regular"],
+    "typeOverrides": {}
+  },
+  {
     "name": "J.Howell '88",
     "team": "LAD",
     "positions": ["CP"],
